@@ -1,0 +1,9 @@
+project: savantenvs/dav1d
+target: dav1d_fuzzer_opts
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dav1d_fuzzer_opts/testsuite
+cmds:
+  - cmd: /mayhem/dav1d_fuzzer_opts
+    libfuzzer: true
+    timeout: 30
